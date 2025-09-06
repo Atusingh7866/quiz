@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="userForm">
+    <h2>Enter Your Details</h2>
+    <input type="text" id="name" placeholder="Enter your name"><br>
+    <input type="number" id="age" placeholder="Enter your age"><br>
+    <button onclick="startQuiz()">Start Quiz</button>
+  </div>
+
+  <div id="quiz" class="hidden">
+    <h2 id="question"></h2>
+    <div id="options"></div>
+    <p id="timer">⏱️ Time Left: <span id="timeLeft">30</span> sec</p>
+  </div>
+
+  <div id="result" class="hidden">
+    <h2>Quiz Finished!</h2>
+    <p id="resultText"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
