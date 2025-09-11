@@ -7,12 +7,38 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div id="userForm">
-    <h2>Enter Your Details</h2>
-    <input type="text" id="name" placeholder="Enter your name"><br>
-    <input type="number" id="age" placeholder="Enter your age"><br>
-    <button onclick="startQuiz()">Start Quiz</button>
+ <div id="userForm">
+  <div>
+    <label for="name">Name:</label><br>
+    <input type="text" id="name" placeholder="Enter Name" />
   </div>
+  <br>
+  <div>
+    <label for="age">Age:</label><br>
+    <input type="number" id="age" placeholder="Enter Age" />
+  </div>
+  <br>
+  <div>
+    <label for="studentClass">Class:</label><br>
+    <input type="text" id="studentClass" placeholder="Enter Class" />
+  </div>
+  <br>
+  <button onclick="startQuiz()">Start Quiz</button>
+</div>
+
+<div id="quiz" class="hidden">
+  <h2 id="question"></h2>
+  <div id="options"></div>
+  <p>⏳ Time left: <span id="timeLeft">30</span>s</p>
+</div>
+
+<div id="result" class="hidden">
+  <h2>Result</h2>
+  <p id="resultText"></p>
+</div>
+
+<script src="script.js"></script>
+
 
   <div id="quiz" class="hidden">
     <h2 id="question"></h2>
